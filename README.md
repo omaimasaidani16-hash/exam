@@ -6,7 +6,7 @@ FastAPI, Pydantic v2, SQLAlchemy 2, SQLite, JWT et pytest.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows : .venv\Scripts\activate
+.\.venv\Scripts\Activate    
 pip install -r requirements.txt
 ```
 
